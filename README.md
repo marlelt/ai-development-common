@@ -10,10 +10,14 @@
 | [workflow.md](./workflow.md) | Issueの作成から設計、実装、レビュー、マージ、引き継ぎまでの標準手順を定義します。 |
 | [prompts.md](./prompts.md) | Codexへの実装、調査、コードレビュー、バグ修正などの依頼テンプレートをまとめます。 |
 | [review-checklist.md](./review-checklist.md) | AIが生成・変更したコードをレビューする際に、変更内容とリスクに応じて選ぶ確認観点をまとめます。 |
+| [knowledge/](./knowledge/) | 共通ナレッジを技術領域ごとにまとめます。[Gitの事例](./knowledge/git.md) |
+| [Pull Requestテンプレート](./.github/pull_request_template.md) | Pull Request本文の記載項目とセルフレビューの観点をそろえます。 |
 
 ## 管理と参照
 
-共通ルールはGitHub上の `ai-development-common` を正本とし、当面は `main` ブランチを基準とします。各プロジェクトへ共通文書を複製して管理しません。固有のルールを記した `project-rules.md`、AI向けの作業指示を記した `AGENTS.md`、Pull Requestテンプレートなどは各プロジェクトで管理します。
+共通ルールはGitHub上の `ai-development-common` を正本とし、当面は `main` ブランチを基準とします。各プロジェクトへ共通ルールの文書を複製して管理しません。固有のルールを記した `project-rules.md` や、AI向けの作業指示を記した `AGENTS.md` などは各プロジェクトで管理します。
+
+共通のPull Requestテンプレートは、利用するリポジトリの `.github/pull_request_template.md` に配置します。プロジェクト固有の調整は利用側で管理します。
 
 - ChatGPTは、利用可能なGitHub連携から共通ルールを取得します。連携を利用できない場合は、人間から共有された文書などを利用できます。
 - Codexは、各プロジェクトの `AGENTS.md` が指定するローカルのクローンから共通ルールを取得します。

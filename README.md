@@ -1,6 +1,6 @@
 # ai-development-common
 
-複数のプロジェクトで再利用できるよう、AI開発の共通ルール、開発手順、依頼テンプレート、レビュー基準をこのリポジトリで一元管理します。
+複数のプロジェクトで再利用できるよう、AI開発の共通ルール、開発手順、依頼テンプレート、コーディング規約、レビュー基準をこのリポジトリで一元管理します。
 
 ## 文書一覧
 
@@ -9,6 +9,7 @@
 | [foundation.md](./foundation.md) | AI開発の基本原則と、人間・ChatGPT・Codexの役割を定義します。 |
 | [workflow.md](./workflow.md) | Issueの作成から設計、実装、レビュー、マージ、引き継ぎまでの標準手順を定義します。 |
 | [prompts.md](./prompts.md) | Codexへの実装、調査、コードレビュー、バグ修正などの依頼テンプレートをまとめます。 |
+| [coding-standards/common.md](./coding-standards/common.md) | 言語共通の実装基準と、言語固有・プロジェクト固有の規約との適用関係を定義します。 |
 | [review-checklist.md](./review-checklist.md) | AIが生成・変更したコードをレビューする際に、変更内容とリスクに応じて選ぶ確認観点をまとめます。 |
 | [knowledge/](./knowledge/) | 共通ナレッジを技術領域ごとにまとめます。[Gitの事例](./knowledge/git.md) |
 | [Pull Requestテンプレート](./.github/pull_request_template.md) | Pull Request本文の記載項目とセルフレビューの観点をそろえます。 |
